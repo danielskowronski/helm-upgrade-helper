@@ -106,6 +106,13 @@ Not yet implemented
 
 ## Usage
 
+### Installation
+
+```bash
+go install github.com/danielskowronski/helm-upgrade-helper/cmd/huh@latest
+huh
+```
+
 ### CLI
 
 ```
